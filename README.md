@@ -1,29 +1,20 @@
-# TiaPortalOpenness
+# NLAOpenness
 
 Engineering Automation toolkit for Siemens TIA Portal Openness using C#/.NET.
 
-## Status
+## Current feature
 
-Initial architecture scaffold. No Siemens Openness API call is included until the target TIA Portal version is explicitly selected and verified against the official Siemens documentation.
+The WPF desktop contains a DB explorer workflow with multi-select project and member trees, a tabular result view and Excel export. The current data source is a demo adapter so the UI can be reviewed without TIA Portal.
 
 ## Version gate
 
-Before adding a Siemens adapter, define the target version in `docs/version-policy.md` and reference only the matching Siemens assemblies and documentation.
+A Siemens adapter must target one exact TIA Portal version and use only the matching official Siemens documentation and assemblies. Unverified APIs and cross-version API mixing are prohibited.
 
-## Planned architecture
+## Solution
 
 - `src/TiaPortalOpenness.Domain`
 - `src/TiaPortalOpenness.Application`
 - `src/TiaPortalOpenness.Infrastructure`
 - `src/TiaPortalOpenness.Cli`
+- `src/TiaPortalOpenness.Desktop`
 - `tests/TiaPortalOpenness.UnitTests`
-
-## Source policy
-
-Only official Siemens sources are accepted for Openness API implementation:
-
-- TIA Portal Openness documentation
-- Siemens Industry Online Support
-- Siemens Developer Portal
-- TIA Portal Help
-- Official Siemens manuals

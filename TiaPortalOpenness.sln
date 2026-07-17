@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TiaPortalOpenness.Domain", "src\TiaPortalOpenness.Domain\TiaPortalOpenness.Domain.csproj", "{B9161B15-A95C-4CB5-B787-BEE08F71BA24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TiaPortalOpenness.Application", "src\TiaPortalOpenness.Application\TiaPortalOpenness.Application.csproj", "{2A4AF898-FCF2-49D4-A939-D8DE6EB0E3A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TiaPortalOpenness.Infrastructure", "src\TiaPortalOpenness.Infrastructure\TiaPortalOpenness.Infrastructure.csproj", "{C5669522-508E-4DD5-A64C-88E8DE4757A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TiaPortalOpenness.Cli", "src\TiaPortalOpenness.Cli\TiaPortalOpenness.Cli.csproj", "{F56EE52B-534E-48A0-9B49-E1692EF62AD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TiaPortalOpenness.Desktop", "src\TiaPortalOpenness.Desktop\TiaPortalOpenness.Desktop.csproj", "{A71317E0-79BF-4E8B-A397-B1D1DAB521C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TiaPortalOpenness.UnitTests", "tests\TiaPortalOpenness.UnitTests\TiaPortalOpenness.UnitTests.csproj", "{56B7E573-31F7-418C-9735-E4488E75C45F}"
+EndProject
+Global
+  GlobalSection(SolutionConfigurationPlatforms) = preSolution
+    Debug|Any CPU = Debug|Any CPU
+    Release|Any CPU = Release|Any CPU
+  EndGlobalSection
+  GlobalSection(ProjectConfigurationPlatforms) = postSolution
+    {B9161B15-A95C-4CB5-B787-BEE08F71BA24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {B9161B15-A95C-4CB5-B787-BEE08F71BA24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {B9161B15-A95C-4CB5-B787-BEE08F71BA24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {B9161B15-A95C-4CB5-B787-BEE08F71BA24}.Release|Any CPU.Build.0 = Release|Any CPU
+    {2A4AF898-FCF2-49D4-A939-D8DE6EB0E3A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {2A4AF898-FCF2-49D4-A939-D8DE6EB0E3A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {2A4AF898-FCF2-49D4-A939-D8DE6EB0E3A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {2A4AF898-FCF2-49D4-A939-D8DE6EB0E3A5}.Release|Any CPU.Build.0 = Release|Any CPU
+    {C5669522-508E-4DD5-A64C-88E8DE4757A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {C5669522-508E-4DD5-A64C-88E8DE4757A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {C5669522-508E-4DD5-A64C-88E8DE4757A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {C5669522-508E-4DD5-A64C-88E8DE4757A7}.Release|Any CPU.Build.0 = Release|Any CPU
+    {F56EE52B-534E-48A0-9B49-E1692EF62AD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {F56EE52B-534E-48A0-9B49-E1692EF62AD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {F56EE52B-534E-48A0-9B49-E1692EF62AD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {F56EE52B-534E-48A0-9B49-E1692EF62AD5}.Release|Any CPU.Build.0 = Release|Any CPU
+    {A71317E0-79BF-4E8B-A397-B1D1DAB521C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {A71317E0-79BF-4E8B-A397-B1D1DAB521C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {A71317E0-79BF-4E8B-A397-B1D1DAB521C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {A71317E0-79BF-4E8B-A397-B1D1DAB521C1}.Release|Any CPU.Build.0 = Release|Any CPU
+    {56B7E573-31F7-418C-9735-E4488E75C45F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+    {56B7E573-31F7-418C-9735-E4488E75C45F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+    {56B7E573-31F7-418C-9735-E4488E75C45F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+    {56B7E573-31F7-418C-9735-E4488E75C45F}.Release|Any CPU.Build.0 = Release|Any CPU
+  EndGlobalSection
+EndGlobal
